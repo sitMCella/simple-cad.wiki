@@ -4,8 +4,6 @@ Simple CAD is a desktop application that aims to provide a general purpuse 2D CA
 
 The following documentation describes the concepts and the features of the Simple CAD application.
 
-![Document](https://github.com/sitMCella/simple-cad/wiki/images/simple_cad.png)
-
 ## CAD Project
 
 A CAD Project consists of the canvas configuration, and the shapes located inside the canvas.
