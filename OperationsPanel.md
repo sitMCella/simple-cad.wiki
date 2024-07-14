@@ -10,4 +10,4 @@ The Cut button triggers the Delete Operation that removes the selected Shape fro
 
 ## Point
 
-The Point button triggers the Switch Operation of the Points (circles) associated with the Shapes in the CAD Canvas. The Points (circles) will apper or disapper from the CAD Canvas based on the previous status of the Switch Operation.
+The Point button triggers the Switch Operation of the Points (circles) associated with the Shapes in the CAD Canvas. The Points (circles) will appear or disappear from the CAD Canvas based on the previous status of the Switch Operation.
