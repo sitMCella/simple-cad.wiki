@@ -6,24 +6,24 @@ The following documentation describes the concepts and the features of the Simpl
 
 ## CAD Project
 
-A CAD Project consists of the canvas configuration, and the shapes located inside the canvas.
+A CAD Project consists of the Canvas configuration, and the Shapes located inside the Canvas.
 
 ## Menu Bar
 
-The [Menu Bar](https://github.com/sitMCella/simple-cad/wiki/MenuBar) contains a list of actionable items on a CAD project.
+The [Menu Bar](https://github.com/sitMCella/simple-cad/wiki/MenuBar) contains a list of actionable items for the CAD Project.
 
 ## Drawers Panel
 
-The [Drawers Panel](https://github.com/sitMCella/simple-cad/wiki/DrawersPanel) contains a list of buttons with the shape drawers.
+The [Drawers Panel](https://github.com/sitMCella/simple-cad/wiki/DrawersPanel) contains the Shape Drawers.
 
 ## Operations Panel
 
-The [Operations Panel](https://github.com/sitMCella/simple-cad/wiki/OperationsPanel) contains a list of buttons with the operations that can be applied either on the canvas or the shapes.
+The [Operations Panel](https://github.com/sitMCella/simple-cad/wiki/OperationsPanel) contains Operations that can be applied either on the Canvas or the Shapes.
 
 ## Properties Panel
 
-The [Properties Panel](https://github.com/sitMCella/simple-cad/wiki/PropertiesPanel) contains the properties definition of either the canvas or the selected shape.
+The [Properties Panel](https://github.com/sitMCella/simple-cad/wiki/PropertiesPanel) contains the Properties definition of either the Canvas or the selected Shape.
 
 ## Canvas Section
 
-The [Canvas Section](https://github.com/sitMCella/simple-cad/wiki/CanvasSection) contains the CAD canvas.
+The [Canvas Section](https://github.com/sitMCella/simple-cad/wiki/CanvasSection) contains the CAD Canvas.
