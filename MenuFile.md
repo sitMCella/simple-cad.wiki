@@ -10,7 +10,7 @@ The File Open Action opens a file chooser dialog and triggers the loading of a C
 
 ## Save
 
-The File Save Action opens a file chooser dialog and triggers the storing of the CAD Project to the selected file. If the file does not exist, then it will be created, if the file exists, the file will be replaced. The CAD Canvas dimensions, the Shapes, the Shapes binding with the Categories, and the Categories are stored in the selected file.
+The File Save Action opens a file chooser dialog and triggers the storing of the CAD Project to the selected file. If the file does not exist, then it will be created, if the file exists, the file will be replaced. The CAD Canvas dimensions, the Shapes, the Shapes binding with the Categories, and the Project Categories are stored in the selected file.
 
 ## Close
 
